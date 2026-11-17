@@ -30,12 +30,25 @@ W tym pliku opisywane są wszystkie istotne zmiany w projekcie.
 | 14. | Pabianice - Konstantynów Łódzki | przez: Górkę Pabianicką, Porszewice |
 | 15. | Pabianice - Lutomiersk | przez: Kudrowice, Żytowice, Janowice |
 | 16. | Pabianice - Rydzyny | przez: Władysławów, Pawlikowice |
-| 17. | Łęczyca - Łódź | przez: Ozorków, Zgierz  (🚍 *Dynamic Travel* ) |
-| 18. | Łęczyca - Łódź | przez: Ozorków, Zgierz  (🚍 *Wicher Travel* ) |
+| 17. | Łęczyca - Łódź | przez: Sierpów, Ozorków, Emilię, Zgierz  (🚍 *Dynamic Travel* ) |
+| 18. | Łęczyca - Łódź | przez: Sierpów, Ozorków, Zgierz  (🚍 *Wicher Travel* ) |
+| 19. | Kutno - Łódź | przez: Młogoszyn, Piątek, Gieczno, Białą, Zgierz |
+| 20. | Gąbin - Łódź | przez: Pacynę, Żychlin, Bedlno, Młogoszyn, Piątek, Gieczno, Białą, Zgierz |
 
 ---
 
 ### Historia wersji feedu:
+
+<details>
+<summary><strong>ver. 202611_003 (2026-11-17)</strong></summary>
+
+**Dodano nowe linie:**
+
+- linię Kutno - Łódź,
+- linię Gąbin - Łódź.
+
+Łączna liczba linii w projekcie: 20
+</details>
 
 <details>
 <summary><strong>ver. 202611_002 (2026-11-10)</strong></summary>
