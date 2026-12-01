@@ -34,10 +34,27 @@ W tym pliku opisywane są wszystkie istotne zmiany w projekcie.
 | 18. | Łęczyca - Łódź | przez: Sierpów, Ozorków, Zgierz  (🚍 *Wicher Travel* ) |
 | 19. | Kutno - Łódź | przez: Młogoszyn, Piątek, Gieczno, Białą, Zgierz |
 | 20. | Gąbin - Łódź | przez: Pacynę, Żychlin, Bedlno, Młogoszyn, Piątek, Gieczno, Białą, Zgierz |
+| 21. | Szczawin - Zgierz | przez: Smardzew, Łagiewniki Nowe (w wybranych kursach przez: Łagiewniki, Skotniki) |
+| 22. | Dąbrówka Strumiany - Zgierz | przez: Dąbrówkę Wielką (w wybranych kursach przez: Rosanów) |
+| 23. | Brachowice - Zgierz | przez: Władysławów, Besiekierz, Kębliny (w wybranych kursach przez: Rogóżno) |
+| 24. | Grotniki - Zgierz | przez: Jedlicze, Jastrzębie Górne |
 
 ---
 
 ### Historia wersji feedu:
+
+<details>
+<summary><strong>ver. 202612_001 (2026-12-01)</strong></summary>
+
+**Dodano nowe linie:**
+
+- linię Szczawin - Zgierz,
+- linię Dąbrówka Strumiany - Zgierz,
+- linię Brachowice - Zgierz,
+- linię Grotniki - Zgierz.
+
+Łączna liczba linii w projekcie: 24
+</details>
 
 <details>
 <summary><strong>ver. 202611_003 (2026-11-17)</strong></summary>
