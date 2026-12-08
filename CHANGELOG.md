@@ -30,18 +30,33 @@ W tym pliku opisywane są wszystkie istotne zmiany w projekcie.
 | 14. | Pabianice - Konstantynów Łódzki | przez: Górkę Pabianicką, Porszewice |
 | 15. | Pabianice - Lutomiersk | przez: Kudrowice, Żytowice, Janowice |
 | 16. | Pabianice - Rydzyny | przez: Władysławów, Pawlikowice |
-| 17. | Łęczyca - Łódź | przez: Sierpów, Ozorków, Emilię, Zgierz  (🚍 *Dynamic Travel* ) |
-| 18. | Łęczyca - Łódź | przez: Sierpów, Ozorków, Zgierz  (🚍 *Wicher Travel* ) |
+| 17. | Łęczyca - Łódź | przez: Sierpów, Ozorków, Emilię, Zgierz  (🚌 *Dynamic Travel* ) |
+| 18. | Łęczyca - Łódź | przez: Sierpów, Ozorków, Zgierz  (🚌 *Wicher Travel* ) |
 | 19. | Kutno - Łódź | przez: Młogoszyn, Piątek, Gieczno, Białą, Zgierz |
 | 20. | Gąbin - Łódź | przez: Pacynę, Żychlin, Bedlno, Młogoszyn, Piątek, Gieczno, Białą, Zgierz |
 | 21. | Szczawin - Zgierz | przez: Smardzew, Łagiewniki Nowe (w wybranych kursach przez: Łagiewniki, Skotniki) |
 | 22. | Dąbrówka Strumiany - Zgierz | przez: Dąbrówkę Wielką (w wybranych kursach przez: Rosanów) |
 | 23. | Brachowice - Zgierz | przez: Władysławów, Besiekierz, Kębliny (w wybranych kursach przez: Rogóżno) |
 | 24. | Grotniki - Zgierz | przez: Jedlicze, Jastrzębie Górne |
+| 25. | Poddębice - Łódź | przez: Panaszew, Kołoszyn, Stary Adamów, Aleksandrów Łódzki  (🚌 *Dynamic Travel* ) |
+| 26. | Poddębice - Łódź | przez: Panaszew, Kołoszyn, Stary Adamów, Aleksandrów Łódzki (w wybranych kursach przez: Dalików  (🚌 *Wicher Travel* ) |
+| 27. | Uniejów - Łódź | przez: Niewiesz, Poddębice, Panaszew, Kołoszyn, Stary Adamów, Aleksandrów Łódzki |
 
 ---
 
 ### Historia wersji feedu:
+
+<details>
+<summary><strong>ver. 202612_002 (2026-12-08)</strong></summary>
+
+**Dodano nowe linie:**
+
+- linię Poddębice - Łódź (przewoźnik: Dynamic Travel),
+- linię Poddębice - Łódź (przewoźnik: Wicher Travel),
+- linię Uniejów - Łódź.
+
+Łączna liczba linii w projekcie: 27
+</details>
 
 <details>
 <summary><strong>ver. 202612_001 (2026-12-01)</strong></summary>
