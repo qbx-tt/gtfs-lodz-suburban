@@ -41,10 +41,25 @@ W tym pliku opisywane są wszystkie istotne zmiany w projekcie.
 | 25. | Poddębice - Łódź | przez: Panaszew, Kołoszyn, Stary Adamów, Aleksandrów Łódzki  (🚌 *Dynamic Travel* ) |
 | 26. | Poddębice - Łódź | przez: Panaszew, Kołoszyn, Stary Adamów, Aleksandrów Łódzki (w wybranych kursach przez: Dalików  (🚌 *Wicher Travel* ) |
 | 27. | Uniejów - Łódź | przez: Niewiesz, Poddębice, Panaszew, Kołoszyn, Stary Adamów, Aleksandrów Łódzki |
+| 28. | Poddębice - Borysew (PKP Poddębice) | przez: Praga, Borysew (*linia skomunikowana z pociągami ŁKA*) |
 
 ---
 
 ### Historia wersji feedu:
+
+<details>
+<summary><strong>ver. 202612_003 (2026-12-15)</strong></summary>
+
+**Dodano nowe linie:**
+
+- linię Poddębice - Borysew (PKP Poddębice).
+
+**Korekty danych:**
+
+Poprawiono drobne błędy, skorygowano dane z rozkładami źródłowymi.
+
+Łączna liczba linii w projekcie: 28
+</details>
 
 <details>
 <summary><strong>ver. 202612_002 (2026-12-08)</strong></summary>
