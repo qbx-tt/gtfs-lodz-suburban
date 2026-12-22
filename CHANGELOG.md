@@ -48,6 +48,24 @@ W tym pliku opisywane są wszystkie istotne zmiany w projekcie.
 ### Historia wersji feedu:
 
 <details>
+<summary><strong>ver. 202612_004 (2026-12-22)</strong></summary>
+
+**Zaktualizowano rozkłady jazdy:**
+
+- w związku z zakończeniem prac drogowych:
+    - linia Tuszyn - Łódź,
+    - linia Rzgów - Czyżeminek,
+- w związku z rozpoczęciem prac drogowych:
+    - linia Dąbrówka Strumiany - Zgierz (w kursach przez Rosanów),
+- z uwagi na okres świąteczno-noworoczny (zmniejszenie częstotliwości kursowania):
+    - linia Głowno - Łódź,
+    - linia Kutno - Łódź,
+    - linia Piotrków Trybunalski - Łódź.
+
+Łączna liczba linii w projekcie: 28
+</details>
+
+<details>
 <summary><strong>ver. 202612_003 (2026-12-15)</strong></summary>
 
 **Dodano nowe linie:**
