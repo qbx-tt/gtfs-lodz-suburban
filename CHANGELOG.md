@@ -48,6 +48,26 @@ W tym pliku opisywane są wszystkie istotne zmiany w projekcie.
 ### Historia wersji feedu:
 
 <details>
+<summary><strong>ver. 202612_005 (2026-12-29)</strong></summary>
+
+**Zaktualizowano rozkłady jazdy:**
+
+- z uwagi na okres sylwestrowo-noworoczny:
+    - linia Koluszki - Łódź,
+    - linia Koluszki - Brzeziny.
+
+**Dodano plik shapes.txt:**
+
+Wyrysowanie tras na mapie i dodanie pliku `shapes.txt` dla wszystkich linii.
+
+**Korekty danych:**
+
+Poprawiono drobne błędy, skorygowano dane z rozkładami źródłowymi.
+
+Łączna liczba linii w projekcie: 28
+</details>
+
+<details>
 <summary><strong>ver. 202612_004 (2026-12-22)</strong></summary>
 
 **Zaktualizowano rozkłady jazdy:**
