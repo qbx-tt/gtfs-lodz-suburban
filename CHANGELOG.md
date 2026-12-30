@@ -48,6 +48,18 @@ W tym pliku opisywane są wszystkie istotne zmiany w projekcie.
 ### Historia wersji feedu:
 
 <details>
+<summary><strong>ver. 202612_006 (2026-12-30)</strong></summary>
+
+**Zaktualizowano rozkłady jazdy:**
+
+- z uwagi na okres sylwestrowo-noworoczny:
+    - linia Tuszyn - Łódź,
+    - linia Poddębice - Łódź (🚌 *Dynamic Travel* ).
+
+Łączna liczba linii w projekcie: 28
+</details>
+
+<details>
 <summary><strong>ver. 202612_005 (2026-12-29)</strong></summary>
 
 **Zaktualizowano rozkłady jazdy:**
